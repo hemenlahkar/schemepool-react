@@ -1,0 +1,153 @@
+[
+    {
+        "id": "pm-kisan",
+        "name": "PM Kisan Samman Nidhi",
+        "description": "Income support of ₹6000 per year to small and marginal farmers.",
+        "eligibility": {
+            "ageMin": 18,
+            "ageMax": 120,
+            "incomeMax": 200000,
+            "occupation": [
+                "farmer"
+            ],
+            "location": [
+                "all"
+            ]
+        },
+        "documents": [
+            "Aadhaar Card",
+            "Land records",
+            "Bank account details",
+            "Passport size photo"
+        ],
+        "steps": [
+            "Visit the official PM-KISAN portal (pmkisan.gov.in)",
+            "Click on 'New Farmer Registration'",
+            "Enter Aadhaar number and captcha",
+            "Fill in personal and land details",
+            "Upload required documents",
+            "Submit and note the registration number"
+        ],
+        "officialLink": "https://pmkisan.gov.in"
+    },
+    {
+        "id": "pmmvy",
+        "name": "Pradhan Mantri Matru Vandana Yojana",
+        "description": "Cash incentive of ₹5000 for pregnant women and lactating mothers for first living child.",
+        "eligibility": {
+            "ageMin": 18,
+            "ageMax": 45,
+            "incomeMax": 200000,
+            "occupation": [
+                "general"
+            ],
+            "location": [
+                "all"
+            ]
+        },
+        "documents": [
+            "Aadhaar Card",
+            "Maternity card/Proof of pregnancy",
+            "Bank account details",
+            "Passport size photo"
+        ],
+        "steps": [
+            "Visit the nearest Anganwadi center",
+            "Fill the application form",
+            "Submit Aadhaar and bank details",
+            "Receive incentives in installments"
+        ],
+        "officialLink": "https://wcd.nic.in/schemes/pradhan-mantri-matru-vandana-yojana"
+    },
+    {
+        "id": "nsp",
+        "name": "National Scholarship Portal",
+        "description": "Central sector scholarship for college students belonging to economically weaker sections.",
+        "eligibility": {
+            "ageMin": 18,
+            "ageMax": 25,
+            "incomeMax": 250000,
+            "occupation": [
+                "student"
+            ],
+            "location": [
+                "all"
+            ]
+        },
+        "documents": [
+            "Aadhaar Card",
+            "Income certificate",
+            "Previous year mark sheet",
+            "College admission proof",
+            "Bank account details"
+        ],
+        "steps": [
+            "Visit scholarships.gov.in",
+            "Register as a new user",
+            "Fill the application form",
+            "Upload scanned documents",
+            "Submit and take printout"
+        ],
+        "officialLink": "https://scholarships.gov.in"
+    },
+    {
+        "id": "ignoaps",
+        "name": "Indira Gandhi National Old Age Pension Scheme",
+        "description": "Monthly pension of ₹200 for senior citizens living below poverty line.",
+        "eligibility": {
+            "ageMin": 60,
+            "ageMax": 120,
+            "incomeMax": 50000,
+            "occupation": [
+                "senior"
+            ],
+            "location": [
+                "all"
+            ]
+        },
+        "documents": [
+            "Age proof (birth certificate/Aadhaar)",
+            "BPL certificate",
+            "Bank account details",
+            "Passport size photo"
+        ],
+        "steps": [
+            "Visit the local block development office",
+            "Collect the application form",
+            "Attach required documents",
+            "Submit to the concerned officer"
+        ],
+        "officialLink": "https://nsap.nic.in/"
+    },
+    {
+        "id": "pmay",
+        "name": "Pradhan Mantri Awas Yojana (Urban)",
+        "description": "Subsidy for construction or enhancement of houses for urban poor.",
+        "eligibility": {
+            "ageMin": 18,
+            "ageMax": 120,
+            "incomeMax": 300000,
+            "occupation": [
+                "general"
+            ],
+            "location": [
+                "all"
+            ]
+        },
+        "documents": [
+            "Aadhaar Card",
+            "Income certificate",
+            "Residence proof",
+            "Bank account details",
+            "Passport size photo"
+        ],
+        "steps": [
+            "Visit pmaymis.gov.in",
+            "Click on 'Citizen Assessment'",
+            "Select the appropriate category",
+            "Fill in personal and income details",
+            "Upload documents and submit"
+        ],
+        "officialLink": "https://pmaymis.gov.in"
+    }
+]
